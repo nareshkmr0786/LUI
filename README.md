@@ -280,16 +280,6 @@ You (voice / text)
 
 ---
 
-## Roadmap 🗺️
-
-**Shipped:** On-device launcher + LLM, voice conversation, 112 device tools with native function calling, BYOS WebSocket bridge (MCP, event streaming, bidirectional, permission tiers, relay), agent passthrough, notification triage with full history, accessibility screen control, 28 app deep links, cloud TTS, camera/gallery vision, wake word, model auto-download, web search & browse (Jina Reader), ambient context, rich message cards, geofencing & scheduled triggers, Connection Hub, Colmi R09 health ring integration (13 health tools, 24h trend history, proactive stress alerts), wellness mode with 11 bundled ambient/music tracks, four proactive wellbeing scenarios (acute stress recovery, morning briefing, pre-meeting readiness, weekly pattern detection), generative music via self-hosted ACE-Step endpoint with a persistent track library and seamless crossfade loops, Gemma 4 cloud integration. Published to PyPI + npm as `lui-bridge` v0.2.1.
-
-**Next:** Demo video + Kaggle submission for Gemma 4 Good Hackathon (May 18, 2026).
-
-**Later:** Biometric overwatch. Richer accessibility-based screen control (bounds, wait-for-element, vision fallback). Real-time voice conversation (full-duplex, GPU server). Cloud browser API. Generative UI. MCP server registry. Caregiver MCP dashboard for the health ring.
-
----
-
 ## Contributing
 
 1. Fork the repo
